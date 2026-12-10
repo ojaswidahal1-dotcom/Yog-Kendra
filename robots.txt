@@ -1,0 +1,13 @@
+# Robots.txt for Shree Samaj Yog Kendra
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://shreesamajyogkendra.com/sitemap.xml
+
+# Disallow private/admin areas (none in static site)
+# Disallow: /js/
+# Disallow: /css/
+
+# Crawl-delay for polite crawling
+Crawl-delay: 10
